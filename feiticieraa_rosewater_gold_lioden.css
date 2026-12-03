@@ -395,3 +395,32 @@ select {
 }
 
 
+/* ===== GOTHIC DAMASK BACKGROUND ===== */
+
+.den-wrap {
+    background-image:
+        linear-gradient(
+            rgba(45, 25, 38, 0.38),
+            rgba(45, 25, 38, 0.38)
+        ),
+        url("https://i.ibb.co/jkDp54BK/9af64f05b86b5ae299e85489c97e9390.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-color: #392630;
+
+    min-height: 100vh;
+}
+
+/* Keep the content panels readable */
+.den-card {
+    background-color: rgba(248, 240, 232, 0.94);
+}
+
+/* Dark plum accents */
+.den-heading {
+    color: #593744;
+}
+
