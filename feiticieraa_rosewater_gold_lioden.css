@@ -395,32 +395,28 @@ select {
 }
 
 
-/* ===== GOTHIC DAMASK BACKGROUND ===== */
+
+/* ===== GOTHIC DAMASK BACKGROUND FIX ===== */
 
 .den-wrap {
-    background-image:
+    background:
         linear-gradient(
-            rgba(45, 25, 38, 0.38),
-            rgba(45, 25, 38, 0.38)
+            rgba(45, 25, 38, 0.30),
+            rgba(45, 25, 38, 0.30)
         ),
-        url("https://i.ibb.co/jkDp54BK/9af64f05b86b5ae299e85489c97e9390.jpg");
+        url("https://i.ibb.co/jkDp54BK/9af64f05b86b5ae299e85489c97e9390.jpg")
+        center center / cover repeat !important;
 
-    background-size: cover;
-    background-position: center;
-    background-repeat: repeat;
-    background-attachment: fixed;
-    background-color: #392630;
-
-    min-height: 100vh;
+    background-color: #392630 !important;
+    border: 1px solid #bd9560 !important;
 }
 
-/* Keep the content panels readable */
-.den-card {
-    background-color: rgba(248, 240, 232, 0.94);
+/* Preserve the parchment cards */
+.den-wrap .den-card {
+    background: rgba(248, 240, 232, 0.94) !important;
 }
 
-/* Dark plum accents */
-.den-heading {
-    color: #593744;
+/* Preserve the plum and gold aesthetic */
+.den-wrap .den-heading {
+    color: #593744 !important;
 }
-
