@@ -1,0 +1,234 @@
+/* FEITICIERAA — ROSEWATER & ANTIQUE GOLD
+   Lioden territory stylesheet
+   Palette: plum / dusty mauve / rosewater / parchment / antique gold
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap');
+
+:root {
+  --plum: #392630;
+  --wine: #593744;
+  --mauve: #806174;
+  --rose: #c69aaa;
+  --blush: #ead8dc;
+  --parchment: #f8f0e8;
+  --gold: #bd9560;
+  --ink: #44343d;
+}
+
+/* Overall page */
+body {
+  background-color: #d9c4cc !important;
+  background-image:
+    radial-gradient(ellipse at 12% 12%, rgba(255,247,240,.72), transparent 42%),
+    radial-gradient(ellipse at 88% 38%, rgba(128,97,116,.22), transparent 48%),
+    radial-gradient(ellipse at 24% 88%, rgba(255,239,231,.55), transparent 44%) !important;
+  background-attachment: fixed !important;
+  color: var(--ink) !important;
+  font-family: 'Nunito', sans-serif !important;
+}
+
+/* Top account bar and navigation */
+.topbar {
+  background: linear-gradient(110deg, #392630, #634456) !important;
+  color: #f8f0e8 !important;
+  border-bottom: 2px solid var(--gold) !important;
+}
+.topbar a, .topbar a:visited {
+  color: #f8f0e8 !important;
+}
+.topbar a:hover { color: #e9cda7 !important; }
+
+.navbar, .navbar-default {
+  background: rgba(89,55,68,.97) !important;
+  border: 0 !important;
+  border-bottom: 2px solid var(--gold) !important;
+}
+.navbar-default .navbar-nav > li > a,
+.navbar .navbar-nav > li > a {
+  color: #f8f0e8 !important;
+  font-family: 'Cormorant Garamond', serif !important;
+  font-size: 17px !important;
+}
+.navbar-default .navbar-nav > li > a:hover,
+.navbar .navbar-nav > li > a:hover {
+  background: rgba(255,255,255,.09) !important;
+  color: #e9cda7 !important;
+}
+
+/* Main typography and links */
+h1, h2, h3, h4, h5, .h1, .h2, .h3 {
+  color: var(--wine) !important;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+}
+a, a:visited { color: #80566c !important; }
+a:hover { color: #a77b45 !important; text-decoration: none !important; }
+
+/* Panels, tables and profile content */
+.panel {
+  background: rgba(248,240,232,.90) !important;
+  border: 1px solid rgba(189,149,96,.75) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 16px rgba(57,38,48,.10) !important;
+}
+.panel-heading {
+  background: linear-gradient(110deg, #593744, #806174) !important;
+  color: #f8f0e8 !important;
+  border-color: var(--gold) !important;
+  border-radius: 10px 10px 0 0 !important;
+}
+.panel-heading a, .panel-heading a:visited { color: #f8f0e8 !important; }
+.table, .table-striped, .table-bordered {
+  background: rgba(248,240,232,.82) !important;
+  color: var(--ink) !important;
+}
+.table > thead > tr > th,
+.table > tbody > tr > th {
+  background: rgba(89,55,68,.94) !important;
+  color: #f8f0e8 !important;
+  border-color: var(--gold) !important;
+}
+.table > tbody > tr > td {
+  border-color: rgba(189,149,96,.42) !important;
+}
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background: rgba(234,216,220,.55) !important;
+}
+.breadcrumb {
+  background: rgba(248,240,232,.78) !important;
+  border: 1px solid rgba(189,149,96,.6) !important;
+  border-radius: 8px !important;
+}
+input, textarea, select {
+  background: #fffaf5 !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--gold) !important;
+  border-radius: 6px !important;
+}
+
+/* Territory description custom blocks */
+.den-wrap {
+  max-width: 780px;
+  margin: 20px auto;
+  padding: 16px;
+  color: var(--ink);
+  font-family: 'Nunito', sans-serif;
+  background:
+    radial-gradient(ellipse at 10% 10%, rgba(255,245,239,.62), transparent 48%),
+    radial-gradient(ellipse at 90% 45%, rgba(143,104,125,.18), transparent 52%),
+    rgba(217,192,201,.62);
+  border: 1px solid rgba(189,149,96,.8);
+  border-radius: 18px;
+}
+.den-banner {
+  padding: 30px 16px;
+  text-align: center;
+  color: var(--parchment);
+  background: linear-gradient(135deg, #392630, #593744 58%, #806174);
+  border: 2px solid var(--gold);
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(57,38,48,.18);
+}
+.den-banner h1 {
+  color: #fff3eb !important;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 32px;
+  letter-spacing: 4px;
+  margin: 10px 0;
+}
+.den-kicker {
+  color: #e9cda7;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+.den-card {
+  background: rgba(255,247,240,.82);
+  border: 1px solid rgba(189,149,96,.8);
+  border-radius: 13px;
+  padding: 20px;
+  margin: 18px 0;
+  box-shadow: 0 5px 16px rgba(57,38,48,.09);
+}
+.den-heading {
+  color: var(--wine) !important;
+  text-align: center;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 23px;
+  letter-spacing: 3px;
+}
+.den-note {
+  text-align: center;
+  color: #76596a;
+  line-height: 1.8;
+  font-style: italic;
+}
+.den-queen {
+  display: block;
+  width: 90%;
+  max-width: 450px;
+  height: auto;
+  margin: 18px auto;
+  padding: 6px;
+  background: rgba(255,255,255,.65);
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(57,38,48,.16);
+}
+.den-break {
+  height: 32px;
+  margin: 14px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a77b60;
+  letter-spacing: 7px;
+  background: linear-gradient(90deg, transparent, #bd9560, transparent) center / 90% 1px no-repeat;
+}
+.den-break span {
+  background: rgba(248,240,232,.9);
+  padding: 0 14px;
+}
+.den-button {
+  display: inline-block;
+  padding: 12px 18px;
+  margin: 10px;
+  color: #fff3eb !important;
+  background: linear-gradient(120deg, #593744, #806174);
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  text-decoration: none !important;
+  letter-spacing: 1px;
+}
+.den-button:hover {
+  background: var(--plum);
+  color: #e9cda7 !important;
+}
+.den-wishlist {
+  list-style: none;
+  padding: 0;
+}
+.den-wishlist li {
+  margin: 8px 0;
+  padding: 10px 12px;
+  color: #674655;
+  background: rgba(234,216,220,.65);
+  border-left: 3px solid var(--gold);
+  border-radius: 5px;
+}
+.den-footer {
+  text-align: center;
+  color: #76566a;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 3px;
+  padding: 18px;
+}
+
+/* Smaller screens */
+@media screen and (max-width: 600px) {
+  .den-wrap { padding: 8px; margin: 8px auto; }
+  .den-card { padding: 14px; }
+  .den-banner h1 { font-size: 24px; }
+  .den-queen { width: 100%; }
+}
